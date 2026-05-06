@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wittycha</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <h1>Wittycha 💚</h1>
+    <input type="text" id="search" placeholder="Cari menu...">
+    <button onclick="toggleDark()">🌙</button>
+</header>
+
+<main>
+
+<section id="menu"></section>
+
+<section id="cart">
+    <h2>Keranjang 🛒</h2>
+    <p>Total Item: <span id="total-item">0</span></p>
+    <ul id="cart-items"></ul>
+    <h3>Total: Rp <span id="total">0</span></h3>
+</section>
+
+<section id="checkout">
+    <h2>Checkout</h2>
+    <input type="text" id="nama" placeholder="Nama">
+    <textarea id="alamat" placeholder="Alamat"></textarea>
+    <button onclick="checkout()">Order 💖</button>
+</section>
+
+<section id="receipt">
+    <h2>Struk</h2>
+    <pre id="receipt-text"></pre>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
